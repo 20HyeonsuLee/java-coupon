@@ -41,3 +41,5 @@ server:
       max: 200
       min-spare: 50
     max-connections: 8192
+    keep-alive-timeout: 60000
+    max-keep-alive-requests: 100
